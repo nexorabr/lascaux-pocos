@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lascaux Chocolates Rústicos | Poços de Caldas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--ard:#16110e;--ped:#2a211b;--ped2:#3a2d24;--ouro:#c9a14a;--terra:#b4503a;--terra2:#8f3a28;--creme:#f3ead8;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 16px/1.6 Sora,system-ui,sans-serif;color:var(--creme);background:var(--ard);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;line-height:1.02}
+.w{padding:72px var(--m)}
+.rot{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;margin-bottom:14px}
+.dk .rot{color:var(--ouro)}.lt .rot{color:var(--terra2)}
+.lt{background:var(--creme);color:var(--ard)}
+.dk{background:var(--ard)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--ouro);color:var(--ard);font-weight:700;text-decoration:none;font-size:15px;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.btn.o{background:transparent;color:var(--creme);box-shadow:inset 0 0 0 1px var(--ouro)}
+/* topo */
+.topo{position:relative;background:var(--ard)}
+.topo .foto{aspect-ratio:4/3;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .txt{padding:36px var(--m) 56px}
+.topo h1{font-size:clamp(44px,13vw,76px);margin-bottom:18px}
+.topo h1 em{color:var(--ouro);font-style:italic}
+.topo p{max-width:34em;color:#d9ccb4;margin-bottom:26px}
+.topo .bt{display:flex;flex-wrap:wrap;gap:12px}
+.marca{font-family:"Libre Caslon Display",serif;letter-spacing:.3em;font-size:13px;text-transform:uppercase;color:var(--ouro);padding:18px var(--m);border-bottom:1px solid #3a2d24}
+/* faixa */
+.faixa{background:var(--ouro);color:var(--ard);padding:22px var(--m);display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.faixa b{font-family:"Libre Caslon Display",serif;font-size:56px;line-height:1;font-weight:400}
+.faixa span{font-weight:600}
+/* vitrine */
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(36px,10vw,56px);margin-bottom:12px}
+.vit .sub{max-width:34em;margin-bottom:32px;color:#cdbf9f}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--ped);display:flex;flex-direction:column;min-width:0;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,22px 100%,0 calc(100% - 22px))}
+.card .pic{aspect-ratio:1/1}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .t{padding:16px 16px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:24px}
+.card p{font-size:14px;color:#cdbf9f;flex:1;line-height:1.5}
+.card a{color:var(--ouro);font-weight:700;font-size:14px;text-decoration:none;padding:12px 0 2px;border-top:1px solid var(--ped2);min-height:48px;display:flex;align-items:center}
+.card:last-child:nth-child(odd){grid-column:1/-1}
+.card:last-child:nth-child(odd) .pic{aspect-ratio:16/10}
+/* casa */
+.casa{background:var(--terra);color:var(--creme);padding:0}
+.casa .foto{aspect-ratio:16/10}
+.casa .foto img{width:100%;height:100%;object-fit:cover}
+.casa .t{padding:56px var(--m) 64px}
+.casa .rot{color:#f3d9a4}
+.casa p.fr{font-family:"Libre Caslon Display",serif;font-size:clamp(30px,8.4vw,46px);line-height:1.12;margin-bottom:22px}
+.casa p.en{font-size:15px;color:#f6e6d2}
+/* galeria */
+.gal .g{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.gal .g .pic{aspect-ratio:1/1;overflow:hidden}
+.gal .g .pic img{width:100%;height:100%;object-fit:cover}
+.gal .g .l{grid-column:1/-1}.gal .g .l .pic{aspect-ratio:16/10}
+/* depoimentos */
+.dep{background:var(--ped)}
+.dep .lista{display:grid;gap:16px;margin-top:26px}
+.dep blockquote{background:var(--ard);padding:26px 22px;border-left:4px solid var(--ouro)}
+.dep blockquote p{font-size:16px;line-height:1.6;margin-bottom:14px}
+.dep cite{font-style:normal;font-size:13px;color:var(--ouro);font-weight:700;letter-spacing:.04em}
+.dep .est{color:var(--ouro);letter-spacing:.2em;font-size:14px;margin-bottom:10px}
+/* pedido */
+.ped form{margin-top:24px;display:grid;gap:16px;max-width:560px}
+.ped fieldset{border:0;display:grid;gap:10px;padding:0}
+.ped legend{font-weight:700;margin-bottom:10px}
+.ped fieldset label{background:#fff8ea;border:1.5px solid var(--ard);padding:12px 16px;display:flex;align-items:center;font-weight:600;color:var(--ard)}
+.ped label:has(input[type=checkbox]:checked){background:var(--ard);color:var(--ouro);border-color:var(--ard)}
+.ped label:has(:focus-visible){outline:3px solid var(--terra);outline-offset:2px}
+.ped input[type=text]{border:1.5px solid var(--ard);background:#fff8ea;padding:0 14px;font:inherit;color:var(--ard)}
+.ped [data-msg]{background:var(--ard);color:var(--creme);padding:16px 18px;font-size:14px;border-left:4px solid var(--ouro)}
+.ped .btn{width:100%}
+/* dúvidas */
+.duv details{border-bottom:1px solid var(--ped2)}
+.duv summary{font-weight:600;padding:8px 0}
+.duv details p{padding:0 0 18px;color:#cdbf9f;max-width:40em}
+.duv .l{margin-top:24px}
+/* horário */
+.hor{background:var(--ouro);color:var(--ard)}
+.hor .rot{color:var(--ard)}
+.hor ul{list-style:none;padding:0;margin:20px 0 28px;max-width:420px}
+.hor li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(22,17,14,.25);font-weight:600}
+.hor address{font-style:normal;max-width:30em;margin-bottom:22px}
+.hor .btn{background:var(--ard);color:var(--ouro)}
+footer{background:var(--ard);padding:34px var(--m) 130px;color:#a89a7c;font-size:13px}
+footer b{font-family:"Libre Caslon Display",serif;color:var(--ouro);letter-spacing:.25em;font-weight:400;font-size:15px;display:block;margin-bottom:6px}
+/* fixo */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;transform:translateY(190%);transition:transform .3s cubic-bezier(.23,1,.32,1)}
+.fixo.on{transform:none}
+.fixo .btn{width:100%;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+@media(min-width:900px){
+ :root{--m:56px}
+ .w{padding:110px max(var(--m),calc((100vw - 1160px)/2))}
+ .marca{padding-left:max(var(--m),calc((100vw - 1160px)/2))}
+ .topo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(900px,100vh)}
+ .topo .foto{order:2;aspect-ratio:auto;height:100%}
+ .topo .txt{padding:90px var(--m) 90px max(var(--m),calc((100vw - 1160px)/2));align-self:center}
+ .topo .foto img{object-position:60% 50%}
+ .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+ .card:last-child:nth-child(odd){grid-column:auto}
+ .card:last-child:nth-child(odd) .pic{aspect-ratio:1/1}
+ .casa{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+ .casa .foto{aspect-ratio:auto;height:100%}
+ .casa .t{padding:100px max(var(--m),calc((100vw - 1160px)/2)) 100px 70px;align-self:center}
+ .gal .g{grid-template-columns:repeat(3,1fr);gap:16px}
+ .gal .g .l{grid-column:span 2}.gal .g .l .pic{aspect-ratio:auto;height:100%}
+ .dep .lista{grid-template-columns:1fr 1fr}
+ .fixo{display:none}
+}
+</style>
+</head>
+<body>
+<div class="marca" data-abre="0">Lascaux · Chocolates rústicos</div>
+<header class="topo">
+ <div class="foto"><img src="img/topo.jpg" alt="Pedaços de chocolate rústico de várias cores sobre uma tábua de madeira" width="1376" height="768"></div>
+ <div class="txt">
+  <p class="rot" style="color:var(--ouro);font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;margin-bottom:14px" data-abre="1">Poços de Caldas · Minas Gerais</p>
+  <h1 data-abre="2">Chocolate que parece <em>pedra</em>.</h1>
+  <p data-abre="3">Chocolates rústicos em pedaços, tábua de degustação, fondue e caixas de presente com laço dourado, num casarão em frente ao Parque José Affonso Junqueira.</p>
+  <div class="bt" data-abre="4">
+   <a class="btn" data-btn href="#pedido">Monte o seu pedido</a>
+   <a class="btn o" data-btn href="#vitrine">Ver o que tem</a>
+  </div>
+ </div>
+</header>
+<div class="faixa"><b>4,6</b><span>nota no Google, com 768 avaliações</span></div>
+
+<section class="w dk vit" id="vitrine">
+ <p class="rot">A vitrine</p>
+ <h2>Cinco jeitos de provar.</h2>
+ <p class="sub">Toque em "Quero este" para já montar a mensagem no WhatsApp. Os valores a gente passa na conversa.</p>
+ <div class="cards">
+  <article class="card"><div class="pic"><img src="img/tabua.jpg" alt="Tábua de madeira com pedaços de chocolate de várias cores" loading="lazy"></div><div class="t"><h3>Tábua de degustação</h3><p>Pedaços de chocolate rústico, dos escuros aos claros, numa tábua de madeira para provar um de cada.</p><a href="#pedido" data-btn data-item="Tábua de degustação">Quero este</a></div></article>
+  <article class="card"><div class="pic"><img src="img/azul.jpg" alt="Chocolate azul em formato de pedra ao lado de pedaços escuros" loading="lazy"></div><div class="t"><h3>Chocolates-pedra</h3><p>Chocolates inspirados em pedras naturais, como o azul da foto, com formato de lasca de mineral.</p><a href="#pedido" data-btn data-item="Chocolates inspirados em pedras">Quero este</a></div></article>
+  <article class="card"><div class="pic"><img src="img/blocos-flow.jpg" alt="Blocos de chocolate marmorizados em rosa e verde sobre lajotas de pedra" loading="lazy"></div><div class="t"><h3>Blocos da vitrine</h3><p>Blocos grossos de chocolate em tons de rosa, verde, creme e escuro, como os do balcão da casa.</p><a href="#pedido" data-btn data-item="Chocolates em blocos">Quero este</a></div></article>
+  <article class="card"><div class="pic"><img src="img/caixa-flow.jpg" alt="Caixa branca com laço dourado e etiqueta Lascaux" loading="lazy"></div><div class="t"><h3>Caixa de presente</h3><p>Caixa branca com laço de cetim dourado e etiqueta da casa, pronta para dar de presente.</p><a href="#pedido" data-btn data-item="Caixa de presente">Quero este</a></div></article>
+  <article class="card"><div class="pic"><img src="img/fondue.jpg" alt="Panela de fondue sobre a mesa com pães e duas taças de vinho" loading="lazy"></div><div class="t"><h3>Fondue</h3><p>Panela de fondue servida na mesa, com pães ao lado, à luz de velas.</p><a href="#pedido" data-btn data-item="Fondue">Quero este</a></div></article>
+ </div>
+</section>
+
+<section class="casa">
+ <div class="foto" data-entra="foto"><div class="pic" style="height:100%"><img src="img/fachada.jpg" alt="Fachada branca de casarão colonial com a placa Lascaux" loading="lazy"></div></div>
+ <div class="t">
+  <p class="rot">A casa</p>
+  <p class="fr" data-palavras>Um casarão branco de telhado colonial, bem em frente ao parque.</p>
+  <p class="en">Palace Hotel Galeria 23D, Praça Pedro Sanches, s/n, Centro, Poços de Caldas.</p>
+ </div>
+</section>
+
+<section class="w lt gal">
+ <p class="rot">De perto</p>
+ <h2>Cada pedaço é diferente.</h2>
+ <div class="g">
+  <div class="l" data-entra="foto"><div class="pic"><img src="img/vitrine.jpg" alt="Vitrine do balcão com blocos de chocolate" loading="lazy"></div></div>
+  <div data-entra="foto"><div class="pic"><img src="img/escuros.jpg" alt="Pedaços de chocolate escuro na tábua" loading="lazy"></div></div>
+  <div data-entra="foto"><div class="pic"><img src="img/blocos-claros.jpg" alt="Blocos claros de chocolate na vitrine" loading="lazy"></div></div>
+  <div data-entra="foto"><div class="pic"><img src="img/laco.jpg" alt="Laços dourados nas caixas de presente" loading="lazy"></div></div>
+  <div data-entra="foto"><div class="pic"><img src="img/paes.jpg" alt="Pães sobre a tábua junto ao fondue" loading="lazy"></div></div>
+  <div class="l" data-entra="foto"><div class="pic"><img src="img/porta.jpg" alt="Entrada do casarão com portas de vidro" loading="lazy"></div></div>
+ </div>
+</section>
+
+<section class="w dk dep">
+ <p class="rot">Quem já foi</p>
+ <h2>Quem deu 5 estrelas.</h2>
+ <div class="lista">
+  <blockquote data-entra="sobe"><div class="est">★★★★★</div><p>Eu fui especialmente para experimentar os chocolates inspirados em pedras naturais e fiquei encantada! O sabor é incrível, muito gostoso e diferente. Meu favorito foi o de Calcita Amarela!</p><cite>Bianca F., no Google</cite></blockquote>
+  <blockquote><div class="est">★★★★★</div><p>Foi uma experiência maravilhosa conhecer esse lugar. Achei sensacional os chocolates inspirados nas pedras minerais. Pedimos a tábua de degustação desses chocolates e a foi é incrível a explosão de sabores e paladar dos chocolares. Achei a idéia genial. Parabéns pelo ótimo atendimento e a atenção e explicação dos funcionários do local.</p><cite>Walquiria, no Google</cite></blockquote>
+  <blockquote data-entra="sobe"><div class="est">★★★★★</div><p>Eu e minha esposa tivemos o prazer de conhecer a Chocolateria Lascaux e foi uma experiência verdadeiramente encantadora. Degustamos um bolo simplesmente excepcional, acompanhado de um atendimento impecável e de um ambiente extremamente acolhedor e charmoso. Para tornar a experiência ainda mais especial, o som de um bom jazz cria uma atmosfera agradável e sofisticada. Um lugar que reúne sabor, elegância e aconchego na medida certa. Sem dúvida, uma experiência que merece ser repetida.</p><cite>Carlos A., no Google</cite></blockquote>
+  <blockquote><div class="est">★★★★★</div><p>Ambiente delicioso, tudo bem arrumado, atendimento excepcional, e a comida maravilhosa. Pedimos 2 tipos de cafés diferentes e um pão de queijo canastra. 10/10. Com certeza será sempre nossa parada em Poços.</p><cite>Jéssica R., no Google</cite></blockquote>
+ </div>
+</section>
+
+<section class="w lt ped" id="pedido">
+ <p class="rot">Monte o pedido</p>
+ <h2>O que vai hoje?</h2>
+ <form data-pedido="5535999158888" data-oi="Oi, Lascaux! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais os valores e como faço para retirar ou receber?">
+  <fieldset><legend>Marque o que te interessa</legend>
+   <label><input type="checkbox" value="a tábua de degustação" checked>Tábua de degustação</label>
+   <label><input type="checkbox" value="chocolates inspirados em pedras">Chocolates-pedra</label>
+   <label><input type="checkbox" value="chocolates em blocos">Blocos da vitrine</label>
+   <label><input type="checkbox" value="uma caixa de presente">Caixa de presente</label>
+   <label><input type="checkbox" value="fondue">Fondue</label>
+  </fieldset>
+  <div><label for="det" style="font-weight:600;display:block;margin-bottom:8px">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"></div>
+  <p data-msg aria-live="polite">Oi, Lascaux! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5535999158888" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</section>
+
+<section class="w dk duv">
+ <p class="rot">Dúvidas</p>
+ <h2>Antes de chamar.</h2>
+ <div class="l">
+  <details><summary>Como faço o pedido?</summary><p>Marque o que quer na seção "Monte o pedido" e toque em enviar. A mensagem já vai pronta no WhatsApp da Lascaux.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+  <details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+  <details><summary>Onde fica?</summary><p>Palace Hotel Galeria 23D, em frente ao Parque José Affonso Junqueira, Praça Pedro Sanches, s/n, Centro, Poços de Caldas.</p></details>
+  <details><summary>Que horas abre?</summary><p>De segunda a sexta, das 11h30 às 20h. Sábado, das 10h30 às 20h30. Domingo, das 10h30 às 19h30.</p></details>
+  <details><summary>Tem algo além de chocolate?</summary><p>Quem já foi cita bolo, café e pão de queijo. Para saber o cardápio do dia, pergunte no WhatsApp.</p></details>
+ </div>
+</section>
+
+<section class="w hor">
+ <p class="rot">Horário e endereço</p>
+ <h2>Venha provar.</h2>
+ <ul>
+  <li><span>Segunda a sexta</span><span>11h30 às 20h</span></li>
+  <li><span>Sábado</span><span>10h30 às 20h30</span></li>
+  <li><span>Domingo</span><span>10h30 às 19h30</span></li>
+ </ul>
+ <address>Palace Hotel Galeria 23D, em frente ao Parque José Affonso Junqueira, Praça Pedro Sanches, s/n, Centro, Poços de Caldas - MG, 37701-002</address>
+ <a class="btn" data-btn href="https://wa.me/5535999158888?text=Oi%2C%20Lascaux!%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</section>
+<footer><b>LASCAUX</b>Chocolates rústicos · Poços de Caldas, MG · @lascaux.chocolateria</footer>
+
+<div class="fixo" id="fixo"><a class="btn" data-btn href="#pedido">Monte o seu pedido</a></div>
+<script>
+(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s();
+document.querySelectorAll('[data-item]').forEach(function(a){a.addEventListener('click',function(){var n=a.getAttribute('data-item');document.querySelectorAll('[data-pedido] input[type=checkbox]').forEach(function(c){c.checked=false});var m={'Tábua de degustação':0,'Chocolates inspirados em pedras':1,'Chocolates em blocos':2,'Caixa de presente':3,'Fondue':4};var cs=document.querySelectorAll('[data-pedido] input[type=checkbox]');if(cs[m[n]]){cs[m[n]].checked=true;cs[m[n]].dispatchEvent(new Event('change',{bubbles:true}))}})})})();
+</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body>
+</html>
